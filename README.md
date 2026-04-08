@@ -1,16 +1,93 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm Sriram Arumugam</h1>
+<h3 align="center">Aspiring Linux System Administrator | DevOps Engineer (Junior)</h3>
 
-<!--
-**navsri006/navsri006** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=Certified+RHCE+%7C+CCNA;Linux+%7C+Networking+%7C+Cloud;Future+DevOps+Engineer;Always+Learning+%26+Building" alt="Typing SVG" />
+</p>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+- 🎓 Computer Network Administration & Management Graduate  
+- 💼 Currently seeking opportunities as a **Linux System Administrator** / **Junior DevOps Engineer**  
+- 🧠 Strong foundation in **Linux, Networking, and Cloud Technologies**  
+- 🌱 Currently learning: **CI/CD Pipelines & DevOps Practices**  
+- 🎯 Goal: Transition into a full-time **DevOps Engineer role**  
+
+💡 *"SriRAM: the only name that comes with built-in RAM"* 💾  
+
+---
+
+## 🛠️ Tech Stack
+
+### 💻 Operating Systems
+![RedHat](https://img.shields.io/badge/RedHat-Linux-red?style=for-the-badge&logo=redhat)
+![Windows](https://img.shields.io/badge/Windows-OS-blue?style=for-the-badge&logo=windows)
+![Windows Server](https://img.shields.io/badge/Windows-Server-0078D6?style=for-the-badge&logo=windows)
+
+### 🌐 Networking
+![Cisco](https://img.shields.io/badge/Cisco-Packet%20Tracer-1BA0D7?style=for-the-badge&logo=cisco)
+![Wireshark](https://img.shields.io/badge/Wireshark-Network%20Analysis-1679A7?style=for-the-badge&logo=wireshark)
+
+### ☁️ Cloud & DevOps
+![AWS](https://img.shields.io/badge/AWS-Cloud-orange?style=for-the-badge&logo=amazonaws)
+![Docker](https://img.shields.io/badge/Docker-Containerization-2496ED?style=for-the-badge&logo=docker)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-Orchestration-326CE5?style=for-the-badge&logo=kubernetes)
+![Ansible](https://img.shields.io/badge/Ansible-Automation-black?style=for-the-badge&logo=ansible)
+![Git](https://img.shields.io/badge/Git-Version%20Control-F05032?style=for-the-badge&logo=git)
+![GitLab](https://img.shields.io/badge/GitLab-CI/CD-FC6D26?style=for-the-badge&logo=gitlab)
+
+### 🗄️ Database & Virtualization
+![MySQL](https://img.shields.io/badge/MySQL-Database-4479A1?style=for-the-badge&logo=mysql)
+![VMware](https://img.shields.io/badge/VMware-Virtualization-607078?style=for-the-badge&logo=vmware)
+
+### 💻 Programming & Scripting
+![Python](https://img.shields.io/badge/Python-Scripting-3776AB?style=for-the-badge&logo=python)
+![Bash](https://img.shields.io/badge/Bash-Scripting-121011?style=for-the-badge&logo=gnubash)
+![C++](https://img.shields.io/badge/C++-Programming-00599C?style=for-the-badge&logo=cplusplus)
+
+---
+
+## 📜 Certifications
+- 🏅 Red Hat Certified Engineer (RHCE)  
+- 🏅 Cisco Certified Network Associate (CCNA)  
+
+---
+
+## 💼 Experience
+**Student Intern – Network Support Trainee & Red Hat Instructor**  
+- Configured and troubleshot network setups using **Packet Tracer**  
+- Worked with **Linux system administration tasks**  
+- Assisted in delivering foundational **Red Hat training concepts**  
+- Performed system diagnostics and networking analysis  
+
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight" alt="stats" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight" alt="streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight" alt="langs" />
+</p>
+
+---
+
+## 🌐 Connect With Me
+- 💼 LinkedIn: https://www.linkedin.com/in/sriam-arumugam/  
+- 📧 Email: sriram.arumugam006@gmail.com  
+
+---
+
+## ⚡ What I'm Focused On
+- Building **CI/CD pipelines using GitLab & Jenkins**  
+- Improving **Linux automation with Ansible & Bash**  
+- Learning **Kubernetes & Cloud Infrastructure deeply**  
+- Working towards real-world **DevOps projects**  
+
+---
+
+⭐️ *Always learning. Always building. Always improving.*
