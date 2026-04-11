@@ -99,4 +99,6 @@
 
 ---
 
-⭐️ *Always learning. Always building. Always improving.*
+" If there’s a skill I haven’t learned yet, just give me a minute – I’m on it  And if you know one I’ve missed, let me know! “ ✌🏼
+
+
