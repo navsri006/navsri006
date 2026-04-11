@@ -14,7 +14,7 @@
 - 🌱 Currently learning: **CI/CD Pipelines & DevOps Practices**  
 - 🎯 Goal: Transition into a full-time **DevOps Engineer role**  
 
-💡 *"SriRAM: the only name that comes with built-in RAM"* 💾  
+💡 *"SriRAM: the only name that comes with built-in RAM"* 💾 #JustFun  
 
 ---
 
