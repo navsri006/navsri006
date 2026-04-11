@@ -48,9 +48,12 @@
 
 ---
 
-## 📜 Certifications
-- 🏅 Red Hat Certified Engineer (RHCE)  
-- 🏅 Cisco Certified Network Associate (CCNA)  
+📜 Certifications
+
+- 🏅 **Red Hat Certified Engineer (RHCE)**
+- 🏅 **Red Hat Certified System Administrator (RHCSA)**
+- 🏅 **Cisco Certified Network Associate (CCNA)**
+- 🏅 **Red Hat Automation with Ansible — RH294** 
 
 ---
 
@@ -60,6 +63,12 @@
 - Worked with **Linux system administration tasks**  
 - Assisted in delivering foundational **Red Hat training concepts**  
 - Performed system diagnostics and networking analysis  
+
+---
+## 🎓 Education
+
+- **MSc Computer Network Administration and Management** — University of Portsmouth (2024–2025)
+- **BE Electrical and Communication Engineering** (2020–2024)
 
 ---
 
