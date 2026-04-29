@@ -11,7 +11,7 @@
 - 🎓 Computer Network Administration & Management Graduate  
 - 💼 Currently seeking opportunities as a **Linux System Administrator** / **Junior DevOps Engineer**  
 - 🧠 Strong foundation in **Linux, Networking, and Cloud Technologies**  
-- 🌱 Currently learning: **CI/CD Pipelines & DevOps Practices**  
+- 🌱 Currently learning: **CI/CD Pipelines, Kubernetes & DevOps Practices**  
 - 🎯 Goal: Transition into a full-time **DevOps Engineer role**  
 
 💡 *"SriRAM: the only name that comes with built-in RAM"* 💾 #JustFun  
